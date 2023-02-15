@@ -302,7 +302,7 @@ data.hist(bins=50, figsize=(20,15))
 plt.show()
 ```
 
-![car_kaggle_sol_15_0](uploads/b3d4db53b825f4b33c34ca45d7b2d743/car_kaggle_sol_15_0.png)
+![car_kaggle_sol_copy_15_0](https://user-images.githubusercontent.com/109428348/219019710-50213cc2-f9c4-4fea-96a7-63fc8f9c1b0e.png)
 
 ```python
 listtrain = data['make']
@@ -564,7 +564,7 @@ data.describe()
 
 </div>
 
-# III. EXPLORATORY DATA ANALYSIS
+# II. EXPLORATORY DATA ANALYSIS
 
 After preprocessing the data, it is analyzed through visual exploration to gather insights about the model that can be applied to the data, understand the diversity in the data and the range of every field.
 
@@ -655,7 +655,7 @@ Skewness: 2.003565
 Kurtosis: 12.057796
 ```
 
-![car_kaggle_sol_26_1](uploads/99d05d9e582b23b980995b4d32ab6413/car_kaggle_sol_26_1.png)
+![car_kaggle_sol_copy_26_1](https://user-images.githubusercontent.com/109428348/219019834-17961f9e-2e73-4ebc-8202-c07c21401347.png)
 
 We can observe that the distribution of prices shows a high positive skewness to the left (skew > 1). A kurtosis value of 12 is very high, meaning that there is a profusion of outliers in the dataset.
 
@@ -667,9 +667,10 @@ sns.distplot(data['sellingprice'], fit=None);
 fig = plt.figure()
 res = stats.probplot(data['sellingprice'], plot=plt)
 ```
-![car_kaggle_sol_28_0](uploads/e8b3d458e3bb856fdf12b13cec71fecb/car_kaggle_sol_28_0.png)
 
-![car_kaggle_sol_28_1](uploads/86f63c90fecca8296df4470f69ddc452/car_kaggle_sol_28_1.png)
+![car_kaggle_sol_copy_28_0](https://user-images.githubusercontent.com/109428348/219019905-b39d074e-29bc-4be1-a70a-f628a2c03288.png)
+
+![car_kaggle_sol_copy_28_1](https://user-images.githubusercontent.com/109428348/219019943-5da518c0-ddce-4657-b6d6-147c7adc5080.png)
 
 We found that converting the value of sellingprice to Log(sellingprice) might be a good solution to have a more normal visualization of the distribution of the Price, however, this alternative has no major or decisive effect on the results of the train and/ or predict procedure in the next section. Therefore, in order not to complicate matters, we decided to keep the whole processed database up to this step to analyze the parameters' correlations and conduct the modeling in the following section.
 
@@ -1069,6 +1070,6 @@ model.score(X_test, y_test)
 ```
 
 ```python
-0.9792117477394104
+0.9487117477394104
 ```
 
